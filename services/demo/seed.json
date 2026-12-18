@@ -1,0 +1,1679 @@
+{
+ "ref": "2026-12-18T14:41:46.020313-03:00",
+ "users": {
+  "admin": {
+   "id": 5,
+   "username": "admin",
+   "email": "",
+   "first_name": "Administrador",
+   "last_name": "",
+   "role": "administrador",
+   "is_online": false,
+   "permissions": [
+    "GERENCIAR_USUARIOS",
+    "FECHAR_CAIXA",
+    "VER_METRICAS",
+    "EDITAR_ESTOQUE",
+    "CANCELAR_PEDIDO"
+   ],
+   "telefone": "",
+   "endereco": {
+    "cep": "",
+    "logradouro": "",
+    "numero": "",
+    "complemento": "",
+    "bairro": "",
+    "cidade": "",
+    "uf": ""
+   },
+   "date_joined": "2026-12-18T14:40:29.508911-03:00"
+  },
+  "atendente": {
+   "id": 1,
+   "username": "atendente",
+   "email": "atendente@demo.local",
+   "first_name": "Ana",
+   "last_name": "Atendente",
+   "role": "atendente",
+   "is_online": false,
+   "permissions": [
+    "CANCELAR_PEDIDO",
+    "FECHAR_CAIXA"
+   ],
+   "telefone": "",
+   "endereco": {
+    "cep": "",
+    "logradouro": "",
+    "numero": "",
+    "complemento": "",
+    "bairro": "",
+    "cidade": "",
+    "uf": ""
+   },
+   "date_joined": "2026-12-18T14:40:04.429197-03:00"
+  },
+  "cozinheiro": {
+   "id": 2,
+   "username": "cozinheiro",
+   "email": "cozinheiro@demo.local",
+   "first_name": "Caio",
+   "last_name": "Cozinheiro",
+   "role": "cozinheiro",
+   "is_online": false,
+   "permissions": [
+    "EDITAR_ESTOQUE"
+   ],
+   "telefone": "",
+   "endereco": {
+    "cep": "",
+    "logradouro": "",
+    "numero": "",
+    "complemento": "",
+    "bairro": "",
+    "cidade": "",
+    "uf": ""
+   },
+   "date_joined": "2026-12-18T14:40:04.949980-03:00"
+  },
+  "entregador": {
+   "id": 3,
+   "username": "entregador",
+   "email": "entregador@demo.local",
+   "first_name": "Edu",
+   "last_name": "Entregador",
+   "role": "entregador",
+   "is_online": false,
+   "permissions": [],
+   "telefone": "",
+   "endereco": {
+    "cep": "",
+    "logradouro": "",
+    "numero": "",
+    "complemento": "",
+    "bairro": "",
+    "cidade": "",
+    "uf": ""
+   },
+   "date_joined": "2026-12-18T14:40:05.465948-03:00"
+  },
+  "cliente": {
+   "id": 4,
+   "username": "cliente",
+   "email": "cliente@demo.local",
+   "first_name": "Clara",
+   "last_name": "Cliente",
+   "role": "cliente",
+   "is_online": false,
+   "permissions": [],
+   "telefone": "",
+   "endereco": {
+    "cep": "",
+    "logradouro": "",
+    "numero": "",
+    "complemento": "",
+    "bairro": "",
+    "cidade": "",
+    "uf": ""
+   },
+   "date_joined": "2026-12-18T14:40:05.975428-03:00"
+  }
+ },
+ "col": {
+  "catalog/categorias": [
+   {
+    "id": 4,
+    "nome": "Bebidas",
+    "descricao": null,
+    "status": true,
+    "created_at": "2026-12-18T14:40:06.544677-03:00",
+    "updated_at": "2026-12-18T14:40:06.544677-03:00"
+   },
+   {
+    "id": 1,
+    "nome": "Lanches",
+    "descricao": null,
+    "status": true,
+    "created_at": "2026-12-18T14:40:06.494400-03:00",
+    "updated_at": "2026-12-18T14:40:06.494400-03:00"
+   },
+   {
+    "id": 2,
+    "nome": "Pasteis",
+    "descricao": null,
+    "status": true,
+    "created_at": "2026-12-18T14:40:06.516333-03:00",
+    "updated_at": "2026-12-18T14:40:06.516333-03:00"
+   },
+   {
+    "id": 3,
+    "nome": "Porções",
+    "descricao": null,
+    "status": true,
+    "created_at": "2026-12-18T14:40:06.536760-03:00",
+    "updated_at": "2026-12-18T14:40:06.536760-03:00"
+   }
+  ],
+  "catalog/produtos": [
+   {
+    "id": 8,
+    "nome": "Batata Frita (porção)",
+    "descricao": "Porção de 300 g.",
+    "preco": "16.00",
+    "categoria": 3,
+    "categoria_nome": "Porções",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/batata-frita.jpeg",
+    "created_at": "2026-12-18T14:40:06.537762-03:00",
+    "updated_at": "2026-12-18T14:40:06.543677-03:00"
+   },
+   {
+    "id": 3,
+    "nome": "Misto Quente",
+    "descricao": "Pão, presunto e queijo na chapa.",
+    "preco": "12.00",
+    "categoria": 1,
+    "categoria_nome": "Lanches",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/misto-quente.jpg",
+    "created_at": "2026-12-18T14:40:06.507965-03:00",
+    "updated_at": "2026-12-18T14:40:06.514306-03:00"
+   },
+   {
+    "id": 4,
+    "nome": "Pastel de Carne",
+    "descricao": "Carne moída temperada.",
+    "preco": "9.00",
+    "categoria": 2,
+    "categoria_nome": "Pasteis",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/pastel-de-carne.jpg",
+    "created_at": "2026-12-18T14:40:06.517372-03:00",
+    "updated_at": "2026-12-18T14:40:06.522686-03:00"
+   },
+   {
+    "id": 6,
+    "nome": "Pastel de Frango",
+    "descricao": "Frango desfiado temperado.",
+    "preco": "10.00",
+    "categoria": 2,
+    "categoria_nome": "Pasteis",
+    "disponibilidade": true,
+    "imagem_url": null,
+    "created_at": "2026-12-18T14:40:06.532577-03:00",
+    "updated_at": "2026-12-18T14:40:06.532577-03:00"
+   },
+   {
+    "id": 7,
+    "nome": "Pastel de Palmito",
+    "descricao": "Palmito com muçarela.",
+    "preco": "11.00",
+    "categoria": 2,
+    "categoria_nome": "Pasteis",
+    "disponibilidade": true,
+    "imagem_url": null,
+    "created_at": "2026-12-18T14:40:06.534744-03:00",
+    "updated_at": "2026-12-18T14:40:06.534744-03:00"
+   },
+   {
+    "id": 5,
+    "nome": "Pastel de Queijo",
+    "descricao": "Muçarela derretida.",
+    "preco": "9.00",
+    "categoria": 2,
+    "categoria_nome": "Pasteis",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/pastel-de-queijo.jpeg",
+    "created_at": "2026-12-18T14:40:06.524687-03:00",
+    "updated_at": "2026-12-18T14:40:06.530322-03:00"
+   },
+   {
+    "id": 9,
+    "nome": "Refrigerante Lata",
+    "descricao": "Lata de 350 ml.",
+    "preco": "6.00",
+    "categoria": 4,
+    "categoria_nome": "Bebidas",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/refrigerante-lata.webp",
+    "created_at": "2026-12-18T14:40:06.545677-03:00",
+    "updated_at": "2026-12-18T14:40:06.550427-03:00"
+   },
+   {
+    "id": 10,
+    "nome": "Suco Natural",
+    "descricao": "Laranja, 300 ml.",
+    "preco": "8.00",
+    "categoria": 4,
+    "categoria_nome": "Bebidas",
+    "disponibilidade": true,
+    "imagem_url": null,
+    "created_at": "2026-12-18T14:40:06.551428-03:00",
+    "updated_at": "2026-12-18T14:40:06.551428-03:00"
+   },
+   {
+    "id": 1,
+    "nome": "X-Burger",
+    "descricao": "Pão, hambúrguer 120 g e queijo prato.",
+    "preco": "18.00",
+    "categoria": 1,
+    "categoria_nome": "Lanches",
+    "disponibilidade": true,
+    "imagem_url": "/media/produtos/x-burger.jpeg",
+    "created_at": "2026-12-18T14:40:06.494400-03:00",
+    "updated_at": "2026-12-18T14:40:06.501964-03:00"
+   },
+   {
+    "id": 2,
+    "nome": "X-Salada",
+    "descricao": "Pão, hambúrguer 120 g, queijo, alface e tomate.",
+    "preco": "21.00",
+    "categoria": 1,
+    "categoria_nome": "Lanches",
+    "disponibilidade": true,
+    "imagem_url": null,
+    "created_at": "2026-12-18T14:40:06.504965-03:00",
+    "updated_at": "2026-12-18T14:40:06.504965-03:00"
+   }
+  ],
+  "inventory/insumos": [
+   {
+    "id": 6,
+    "nome": "Alface (folha)",
+    "unidade_medida": "UN",
+    "quantidade_atual": "38.000",
+    "estoque_minimo": "10.000",
+    "created_at": "2026-12-18T14:40:06.489368-03:00",
+    "updated_at": "2026-12-18T14:40:06.489368-03:00"
+   },
+   {
+    "id": 13,
+    "nome": "Batata congelada",
+    "unidade_medida": "KG",
+    "quantidade_atual": "7.700",
+    "estoque_minimo": "2.000",
+    "created_at": "2026-12-18T14:40:06.492392-03:00",
+    "updated_at": "2026-12-18T14:40:06.492392-03:00"
+   },
+   {
+    "id": 9,
+    "nome": "Carne moída temperada",
+    "unidade_medida": "KG",
+    "quantidade_atual": "3.840",
+    "estoque_minimo": "1.000",
+    "created_at": "2026-12-18T14:40:06.490382-03:00",
+    "updated_at": "2026-12-18T14:40:06.490382-03:00"
+   },
+   {
+    "id": 11,
+    "nome": "Frango desfiado",
+    "unidade_medida": "KG",
+    "quantidade_atual": "2.000",
+    "estoque_minimo": "1.000",
+    "created_at": "2026-12-18T14:40:06.491387-03:00",
+    "updated_at": "2026-12-18T14:40:06.491387-03:00"
+   },
+   {
+    "id": 3,
+    "nome": "Hambúrguer bovino 120 g",
+    "unidade_medida": "UN",
+    "quantidade_atual": "47.000",
+    "estoque_minimo": "15.000",
+    "created_at": "2026-12-18T14:40:06.488854-03:00",
+    "updated_at": "2026-12-18T14:40:06.488854-03:00"
+   },
+   {
+    "id": 8,
+    "nome": "Massa de pastel",
+    "unidade_medida": "UN",
+    "quantidade_atual": "78.000",
+    "estoque_minimo": "20.000",
+    "created_at": "2026-12-18T14:40:06.490382-03:00",
+    "updated_at": "2026-12-18T14:40:06.490382-03:00"
+   },
+   {
+    "id": 12,
+    "nome": "Palmito picado",
+    "unidade_medida": "KG",
+    "quantidade_atual": "0.800",
+    "estoque_minimo": "1.000",
+    "created_at": "2026-12-18T14:40:06.492392-03:00",
+    "updated_at": "2026-12-18T14:40:06.492392-03:00"
+   },
+   {
+    "id": 5,
+    "nome": "Presunto (fatia)",
+    "unidade_medida": "UN",
+    "quantidade_atual": "60.000",
+    "estoque_minimo": "15.000",
+    "created_at": "2026-12-18T14:40:06.489368-03:00",
+    "updated_at": "2026-12-18T14:40:06.489368-03:00"
+   },
+   {
+    "id": 2,
+    "nome": "Pão de forma (fatia)",
+    "unidade_medida": "UN",
+    "quantidade_atual": "80.000",
+    "estoque_minimo": "20.000",
+    "created_at": "2026-12-18T14:40:06.487288-03:00",
+    "updated_at": "2026-12-18T14:40:06.487288-03:00"
+   },
+   {
+    "id": 1,
+    "nome": "Pão de hambúrguer",
+    "unidade_medida": "UN",
+    "quantidade_atual": "57.000",
+    "estoque_minimo": "15.000",
+    "created_at": "2026-12-18T14:40:06.487288-03:00",
+    "updated_at": "2026-12-18T14:40:06.487288-03:00"
+   },
+   {
+    "id": 10,
+    "nome": "Queijo muçarela ralado",
+    "unidade_medida": "KG",
+    "quantidade_atual": "3.000",
+    "estoque_minimo": "1.000",
+    "created_at": "2026-12-18T14:40:06.491387-03:00",
+    "updated_at": "2026-12-18T14:40:06.491387-03:00"
+   },
+   {
+    "id": 4,
+    "nome": "Queijo prato (fatia)",
+    "unidade_medida": "UN",
+    "quantidade_atual": "77.000",
+    "estoque_minimo": "20.000",
+    "created_at": "2026-12-18T14:40:06.489368-03:00",
+    "updated_at": "2026-12-18T14:40:06.489368-03:00"
+   },
+   {
+    "id": 14,
+    "nome": "Refrigerante lata 350 ml",
+    "unidade_medida": "UN",
+    "quantidade_atual": "47.000",
+    "estoque_minimo": "12.000",
+    "created_at": "2026-12-18T14:40:06.493396-03:00",
+    "updated_at": "2026-12-18T14:40:06.493396-03:00"
+   },
+   {
+    "id": 15,
+    "nome": "Suco natural 300 ml",
+    "unidade_medida": "UN",
+    "quantidade_atual": "18.000",
+    "estoque_minimo": "6.000",
+    "created_at": "2026-12-18T14:40:06.493396-03:00",
+    "updated_at": "2026-12-18T14:40:06.493396-03:00"
+   },
+   {
+    "id": 7,
+    "nome": "Tomate (rodela)",
+    "unidade_medida": "UN",
+    "quantidade_atual": "48.000",
+    "estoque_minimo": "10.000",
+    "created_at": "2026-12-18T14:40:06.490382-03:00",
+    "updated_at": "2026-12-18T14:40:06.490382-03:00"
+   }
+  ],
+  "inventory/movimentacoes": [
+   {
+    "id": 12,
+    "insumo": 4,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.590325-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 13,
+    "insumo": 13,
+    "tipo": "SAIDA",
+    "quantidade": "0.300",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.590325-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 11,
+    "insumo": 1,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.589312-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 10,
+    "insumo": 3,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.587809-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 8,
+    "insumo": 8,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.580791-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 9,
+    "insumo": 15,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.580791-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 7,
+    "insumo": 9,
+    "tipo": "SAIDA",
+    "quantidade": "0.160",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.579785-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 6,
+    "insumo": 14,
+    "tipo": "SAIDA",
+    "quantidade": "1.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.563935-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 4,
+    "insumo": 4,
+    "tipo": "SAIDA",
+    "quantidade": "1.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.562935-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 5,
+    "insumo": 7,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.562935-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 3,
+    "insumo": 1,
+    "tipo": "SAIDA",
+    "quantidade": "1.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.561935-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 1,
+    "insumo": 6,
+    "tipo": "SAIDA",
+    "quantidade": "2.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.560933-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   },
+   {
+    "id": 2,
+    "insumo": 3,
+    "tipo": "SAIDA",
+    "quantidade": "1.000",
+    "motivo": "BAIXA",
+    "data": "2026-12-18T14:40:06.560933-03:00",
+    "responsavel": 1,
+    "responsavel_nome": "atendente"
+   }
+  ],
+  "inventory/receitas": [
+   {
+    "id": 21,
+    "produto": 8,
+    "produto_nome": "Batata Frita (porção)",
+    "insumo": 13,
+    "insumo_nome": "Batata congelada",
+    "quantidade_necessaria": "0.300",
+    "created_at": "2026-12-18T14:40:06.543677-03:00",
+    "updated_at": "2026-12-18T14:40:06.543677-03:00"
+   },
+   {
+    "id": 10,
+    "produto": 3,
+    "produto_nome": "Misto Quente",
+    "insumo": 5,
+    "insumo_nome": "Presunto (fatia)",
+    "quantidade_necessaria": "2.000",
+    "created_at": "2026-12-18T14:40:06.515312-03:00",
+    "updated_at": "2026-12-18T14:40:06.515312-03:00"
+   },
+   {
+    "id": 9,
+    "produto": 3,
+    "produto_nome": "Misto Quente",
+    "insumo": 2,
+    "insumo_nome": "Pão de forma (fatia)",
+    "quantidade_necessaria": "2.000",
+    "created_at": "2026-12-18T14:40:06.515312-03:00",
+    "updated_at": "2026-12-18T14:40:06.515312-03:00"
+   },
+   {
+    "id": 11,
+    "produto": 3,
+    "produto_nome": "Misto Quente",
+    "insumo": 4,
+    "insumo_nome": "Queijo prato (fatia)",
+    "quantidade_necessaria": "2.000",
+    "created_at": "2026-12-18T14:40:06.516333-03:00",
+    "updated_at": "2026-12-18T14:40:06.516333-03:00"
+   },
+   {
+    "id": 13,
+    "produto": 4,
+    "produto_nome": "Pastel de Carne",
+    "insumo": 9,
+    "insumo_nome": "Carne moída temperada",
+    "quantidade_necessaria": "0.080",
+    "created_at": "2026-12-18T14:40:06.523687-03:00",
+    "updated_at": "2026-12-18T14:40:06.523687-03:00"
+   },
+   {
+    "id": 12,
+    "produto": 4,
+    "produto_nome": "Pastel de Carne",
+    "insumo": 8,
+    "insumo_nome": "Massa de pastel",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.523687-03:00",
+    "updated_at": "2026-12-18T14:40:06.523687-03:00"
+   },
+   {
+    "id": 17,
+    "produto": 6,
+    "produto_nome": "Pastel de Frango",
+    "insumo": 11,
+    "insumo_nome": "Frango desfiado",
+    "quantidade_necessaria": "0.080",
+    "created_at": "2026-12-18T14:40:06.533741-03:00",
+    "updated_at": "2026-12-18T14:40:06.533741-03:00"
+   },
+   {
+    "id": 16,
+    "produto": 6,
+    "produto_nome": "Pastel de Frango",
+    "insumo": 8,
+    "insumo_nome": "Massa de pastel",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.533741-03:00",
+    "updated_at": "2026-12-18T14:40:06.533741-03:00"
+   },
+   {
+    "id": 18,
+    "produto": 7,
+    "produto_nome": "Pastel de Palmito",
+    "insumo": 8,
+    "insumo_nome": "Massa de pastel",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.535755-03:00",
+    "updated_at": "2026-12-18T14:40:06.535755-03:00"
+   },
+   {
+    "id": 19,
+    "produto": 7,
+    "produto_nome": "Pastel de Palmito",
+    "insumo": 12,
+    "insumo_nome": "Palmito picado",
+    "quantidade_necessaria": "0.070",
+    "created_at": "2026-12-18T14:40:06.535755-03:00",
+    "updated_at": "2026-12-18T14:40:06.535755-03:00"
+   },
+   {
+    "id": 20,
+    "produto": 7,
+    "produto_nome": "Pastel de Palmito",
+    "insumo": 10,
+    "insumo_nome": "Queijo muçarela ralado",
+    "quantidade_necessaria": "0.030",
+    "created_at": "2026-12-18T14:40:06.536760-03:00",
+    "updated_at": "2026-12-18T14:40:06.536760-03:00"
+   },
+   {
+    "id": 14,
+    "produto": 5,
+    "produto_nome": "Pastel de Queijo",
+    "insumo": 8,
+    "insumo_nome": "Massa de pastel",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.531333-03:00",
+    "updated_at": "2026-12-18T14:40:06.531333-03:00"
+   },
+   {
+    "id": 15,
+    "produto": 5,
+    "produto_nome": "Pastel de Queijo",
+    "insumo": 10,
+    "insumo_nome": "Queijo muçarela ralado",
+    "quantidade_necessaria": "0.070",
+    "created_at": "2026-12-18T14:40:06.531333-03:00",
+    "updated_at": "2026-12-18T14:40:06.531333-03:00"
+   },
+   {
+    "id": 22,
+    "produto": 9,
+    "produto_nome": "Refrigerante Lata",
+    "insumo": 14,
+    "insumo_nome": "Refrigerante lata 350 ml",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.551428-03:00",
+    "updated_at": "2026-12-18T14:40:06.551428-03:00"
+   },
+   {
+    "id": 23,
+    "produto": 10,
+    "produto_nome": "Suco Natural",
+    "insumo": 15,
+    "insumo_nome": "Suco natural 300 ml",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.552429-03:00",
+    "updated_at": "2026-12-18T14:40:06.552429-03:00"
+   },
+   {
+    "id": 2,
+    "produto": 1,
+    "produto_nome": "X-Burger",
+    "insumo": 3,
+    "insumo_nome": "Hambúrguer bovino 120 g",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.502964-03:00",
+    "updated_at": "2026-12-18T14:40:06.502964-03:00"
+   },
+   {
+    "id": 1,
+    "produto": 1,
+    "produto_nome": "X-Burger",
+    "insumo": 1,
+    "insumo_nome": "Pão de hambúrguer",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.502964-03:00",
+    "updated_at": "2026-12-18T14:40:06.502964-03:00"
+   },
+   {
+    "id": 3,
+    "produto": 1,
+    "produto_nome": "X-Burger",
+    "insumo": 4,
+    "insumo_nome": "Queijo prato (fatia)",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.503964-03:00",
+    "updated_at": "2026-12-18T14:40:06.503964-03:00"
+   },
+   {
+    "id": 7,
+    "produto": 2,
+    "produto_nome": "X-Salada",
+    "insumo": 6,
+    "insumo_nome": "Alface (folha)",
+    "quantidade_necessaria": "2.000",
+    "created_at": "2026-12-18T14:40:06.506965-03:00",
+    "updated_at": "2026-12-18T14:40:06.506965-03:00"
+   },
+   {
+    "id": 5,
+    "produto": 2,
+    "produto_nome": "X-Salada",
+    "insumo": 3,
+    "insumo_nome": "Hambúrguer bovino 120 g",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.505965-03:00",
+    "updated_at": "2026-12-18T14:40:06.505965-03:00"
+   },
+   {
+    "id": 4,
+    "produto": 2,
+    "produto_nome": "X-Salada",
+    "insumo": 1,
+    "insumo_nome": "Pão de hambúrguer",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.504965-03:00",
+    "updated_at": "2026-12-18T14:40:06.504965-03:00"
+   },
+   {
+    "id": 6,
+    "produto": 2,
+    "produto_nome": "X-Salada",
+    "insumo": 4,
+    "insumo_nome": "Queijo prato (fatia)",
+    "quantidade_necessaria": "1.000",
+    "created_at": "2026-12-18T14:40:06.505965-03:00",
+    "updated_at": "2026-12-18T14:40:06.505965-03:00"
+   },
+   {
+    "id": 8,
+    "produto": 2,
+    "produto_nome": "X-Salada",
+    "insumo": 7,
+    "insumo_nome": "Tomate (rodela)",
+    "quantidade_necessaria": "2.000",
+    "created_at": "2026-12-18T14:40:06.506965-03:00",
+    "updated_at": "2026-12-18T14:40:06.506965-03:00"
+   }
+  ],
+  "finance/categories": [
+   {
+    "id": 4,
+    "name": "Aluguel",
+    "type": "despesa",
+    "description": "Pagamento de aluguel do estabelecimento.",
+    "created_at": "2026-12-18T14:40:01.909546-03:00",
+    "updated_at": "2026-12-18T14:40:01.909546-03:00"
+   },
+   {
+    "id": 3,
+    "name": "Compra de insumos",
+    "type": "despesa",
+    "description": "Aquisição de insumos para producao.",
+    "created_at": "2026-12-18T14:40:01.909546-03:00",
+    "updated_at": "2026-12-18T14:40:01.909546-03:00"
+   },
+   {
+    "id": 5,
+    "name": "Manutenção",
+    "type": "despesa",
+    "description": "Manutencao de equipamentos e estrutura.",
+    "created_at": "2026-12-18T14:40:01.910573-03:00",
+    "updated_at": "2026-12-18T14:40:01.910573-03:00"
+   },
+   {
+    "id": 2,
+    "name": "Outros ganhos",
+    "type": "receita",
+    "description": "Outras entradas de receita.",
+    "created_at": "2026-12-18T14:40:01.909546-03:00",
+    "updated_at": "2026-12-18T14:40:01.909546-03:00"
+   },
+   {
+    "id": 1,
+    "name": "Vendas",
+    "type": "receita",
+    "description": "Vendas de produtos e servicos.",
+    "created_at": "2026-12-18T14:40:01.908043-03:00",
+    "updated_at": "2026-12-18T14:40:01.908043-03:00"
+   }
+  ],
+  "finance/lancamentos": [
+   {
+    "id": 1,
+    "type": "receita",
+    "value": "27.00",
+    "description": "Venda - Pedido #1",
+    "date": "2026-12-18",
+    "payment_method": "dinheiro",
+    "category": 1,
+    "category_name": "Vendas",
+    "responsible": 1,
+    "responsible_name": "atendente",
+    "pedido": 1,
+    "created_at": "2026-12-18T14:40:06.573207-03:00",
+    "updated_at": "2026-12-18T14:40:06.573207-03:00"
+   }
+  ],
+  "orders": [
+   {
+    "id": 4,
+    "status": "criado",
+    "tipo_atendimento": "retirada",
+    "numero_mesa": "Retirada",
+    "numero_comanda": "1004",
+    "cliente": 4,
+    "entregador": null,
+    "entregador_nome": null,
+    "codigo_pin_entrega": null,
+    "comprovante_entrega_url": null,
+    "motivo_falha_entrega": null,
+    "itens": [
+     {
+      "id": 7,
+      "produto": 5,
+      "produto_nome": "Pastel de Queijo",
+      "quantidade": 1,
+      "preco_unitario": "9.00",
+      "subtotal": "9.00"
+     },
+     {
+      "id": 8,
+      "produto": 6,
+      "produto_nome": "Pastel de Frango",
+      "quantidade": 1,
+      "preco_unitario": "10.00",
+      "subtotal": "10.00"
+     }
+    ],
+    "endereco": null,
+    "taxa_entrega": "0.00",
+    "total": "19.00",
+    "payment_method": "pix",
+    "valor_recebido": "0.00",
+    "troco": "0.00",
+    "confirmed_at": null,
+    "cancelled_at": null,
+    "cancelled_by": null,
+    "cancellation_reason": "",
+    "created_at": "2026-12-18T14:40:06.592336-03:00",
+    "updated_at": "2026-12-18T14:40:06.594341-03:00"
+   },
+   {
+    "id": 3,
+    "status": "pronto",
+    "tipo_atendimento": "delivery",
+    "numero_mesa": "Delivery",
+    "numero_comanda": "1003",
+    "cliente": 4,
+    "entregador": 3,
+    "entregador_nome": "Edu Entregador",
+    "codigo_pin_entrega": "2468",
+    "comprovante_entrega_url": null,
+    "motivo_falha_entrega": null,
+    "itens": [
+     {
+      "id": 5,
+      "produto": 1,
+      "produto_nome": "X-Burger",
+      "quantidade": 2,
+      "preco_unitario": "18.00",
+      "subtotal": "36.00"
+     },
+     {
+      "id": 6,
+      "produto": 8,
+      "produto_nome": "Batata Frita (porção)",
+      "quantidade": 1,
+      "preco_unitario": "16.00",
+      "subtotal": "16.00"
+     }
+    ],
+    "endereco": {
+     "id": 1,
+     "cep": "13184-000",
+     "logradouro": "Rua das Palmeiras",
+     "numero": "120",
+     "complemento": "",
+     "bairro": "Jardim Amanda",
+     "cidade": "Hortolândia",
+     "uf": "SP"
+    },
+    "taxa_entrega": "0.00",
+    "total": "52.00",
+    "payment_method": "cartao_credito",
+    "valor_recebido": "0.00",
+    "troco": "0.00",
+    "confirmed_at": "2026-12-18T14:40:06.586807-03:00",
+    "cancelled_at": null,
+    "cancelled_by": null,
+    "cancellation_reason": "",
+    "created_at": "2026-12-18T14:40:06.582799-03:00",
+    "updated_at": "2026-12-18T14:40:06.592336-03:00"
+   },
+   {
+    "id": 2,
+    "status": "em_preparo",
+    "tipo_atendimento": "mesa",
+    "numero_mesa": "3",
+    "numero_comanda": "1002",
+    "cliente": 1,
+    "entregador": null,
+    "entregador_nome": null,
+    "codigo_pin_entrega": null,
+    "comprovante_entrega_url": null,
+    "motivo_falha_entrega": null,
+    "itens": [
+     {
+      "id": 3,
+      "produto": 4,
+      "produto_nome": "Pastel de Carne",
+      "quantidade": 2,
+      "preco_unitario": "9.00",
+      "subtotal": "18.00"
+     },
+     {
+      "id": 4,
+      "produto": 10,
+      "produto_nome": "Suco Natural",
+      "quantidade": 2,
+      "preco_unitario": "8.00",
+      "subtotal": "16.00"
+     }
+    ],
+    "endereco": null,
+    "taxa_entrega": "0.00",
+    "total": "34.00",
+    "payment_method": "pix",
+    "valor_recebido": "0.00",
+    "troco": "0.00",
+    "confirmed_at": "2026-12-18T14:40:06.578281-03:00",
+    "cancelled_at": null,
+    "cancelled_by": null,
+    "cancellation_reason": "",
+    "created_at": "2026-12-18T14:40:06.574220-03:00",
+    "updated_at": "2026-12-18T14:40:06.582799-03:00"
+   },
+   {
+    "id": 1,
+    "status": "finalizado",
+    "tipo_atendimento": "balcao",
+    "numero_mesa": "Balcão",
+    "numero_comanda": "1001",
+    "cliente": 1,
+    "entregador": null,
+    "entregador_nome": null,
+    "codigo_pin_entrega": null,
+    "comprovante_entrega_url": null,
+    "motivo_falha_entrega": null,
+    "itens": [
+     {
+      "id": 1,
+      "produto": 2,
+      "produto_nome": "X-Salada",
+      "quantidade": 1,
+      "preco_unitario": "21.00",
+      "subtotal": "21.00"
+     },
+     {
+      "id": 2,
+      "produto": 9,
+      "produto_nome": "Refrigerante Lata",
+      "quantidade": 1,
+      "preco_unitario": "6.00",
+      "subtotal": "6.00"
+     }
+    ],
+    "endereco": null,
+    "taxa_entrega": "0.00",
+    "total": "27.00",
+    "payment_method": "dinheiro",
+    "valor_recebido": "30.00",
+    "troco": "3.00",
+    "confirmed_at": "2026-12-18T14:40:06.558430-03:00",
+    "cancelled_at": null,
+    "cancelled_by": null,
+    "cancellation_reason": "",
+    "created_at": "2026-12-18T14:40:06.553429-03:00",
+    "updated_at": "2026-12-18T14:40:06.565936-03:00"
+   }
+  ],
+  "users/funcionarios": [
+   {
+    "id": 1,
+    "username": "atendente",
+    "first_name": "Ana",
+    "last_name": "Atendente",
+    "email": "atendente@demo.local",
+    "role": "atendente",
+    "is_online": false,
+    "is_active": true,
+    "date_joined": "2026-12-18T14:40:04.429197-03:00"
+   },
+   {
+    "id": 2,
+    "username": "cozinheiro",
+    "first_name": "Caio",
+    "last_name": "Cozinheiro",
+    "email": "cozinheiro@demo.local",
+    "role": "cozinheiro",
+    "is_online": false,
+    "is_active": true,
+    "date_joined": "2026-12-18T14:40:04.949980-03:00"
+   },
+   {
+    "id": 3,
+    "username": "entregador",
+    "first_name": "Edu",
+    "last_name": "Entregador",
+    "email": "entregador@demo.local",
+    "role": "entregador",
+    "is_online": false,
+    "is_active": true,
+    "date_joined": "2026-12-18T14:40:05.465948-03:00"
+   },
+   {
+    "id": 5,
+    "username": "admin",
+    "first_name": "Administrador",
+    "last_name": "",
+    "email": "",
+    "role": "administrador",
+    "is_online": false,
+    "is_active": true,
+    "date_joined": "2026-12-18T14:40:29.508911-03:00"
+   }
+  ],
+  "core/auditoria": [
+   {
+    "id": 6,
+    "user": 3,
+    "username": "entregador",
+    "acao": "ENCERROU_TURNO",
+    "entidade": "rh_turno",
+    "entidade_id": 1,
+    "detalhes": "Turno encerrado. Saldo dinheiro: R$ 0.00",
+    "data": "2026-12-18T14:41:33.029195-03:00"
+   },
+   {
+    "id": 5,
+    "user": 3,
+    "username": "entregador",
+    "acao": "INICIOU_TURNO",
+    "entidade": "rh_turno",
+    "entidade_id": 1,
+    "detalhes": "Turno iniciado às 17:41:33",
+    "data": "2026-12-18T14:41:33.021313-03:00"
+   },
+   {
+    "id": 4,
+    "user": 5,
+    "username": "admin",
+    "acao": "ALTEROU_PERMISSAO_RBAC",
+    "entidade": "users_rolepermissao",
+    "entidade_id": 3,
+    "detalhes": "Permissão FECHAR_CAIXA concedida com sucesso para atendente.",
+    "data": "2026-12-18T14:41:33.014119-03:00"
+   },
+   {
+    "id": 3,
+    "user": 5,
+    "username": "admin",
+    "acao": "RPA_CONCILIACAO_CAIXA",
+    "entidade": "finance_lancamento",
+    "entidade_id": 0,
+    "detalhes": "Receitas R$ 27.00 | Despesas R$ 0.00 | Saldo R$ 27.00 | Por forma de pagamento -> dinheiro: R$ 27.00 | Dinheiro em turnos R$ 0.00 | Divergência R$ 27.00",
+    "data": "2026-12-18T14:41:33.010206-03:00"
+   },
+   {
+    "id": 2,
+    "user": 5,
+    "username": "admin",
+    "acao": "RPA_ALERTA_ESTOQUE",
+    "entidade": "inventory_insumo",
+    "entidade_id": 0,
+    "detalhes": "15 insumos auditados; 1 críticos: Palmito picado (0.800 KG / min 1.000)",
+    "data": "2026-12-18T14:41:32.998148-03:00"
+   },
+   {
+    "id": 1,
+    "user": 5,
+    "username": "admin",
+    "acao": "RPA_SINCRONIZACAO_PEDIDOS",
+    "entidade": "orders_pedido",
+    "entidade_id": 0,
+    "detalhes": "2 pedidos auditados; 0 sem preparo corrigidos",
+    "data": "2026-12-18T14:41:32.993840-03:00"
+   }
+  ],
+  "core/turnos": [
+   {
+    "id": 1,
+    "user": 3,
+    "username": "entregador",
+    "user_nome": "Edu Entregador",
+    "user_role": "entregador",
+    "inicio": "2026-12-18T14:41:33.019242-03:00",
+    "fim": "2026-12-18T14:41:33.028195-03:00",
+    "saldo_dinheiro": "0.00",
+    "acerto_confirmado": false,
+    "duracao_minutos": 0
+   }
+  ]
+ },
+ "estabelecimento": {
+  "nome": "PL Lanchonete & Pastelaria",
+  "logo": null,
+  "telefone": "",
+  "endereco": "",
+  "cnpj": "",
+  "taxa_entrega": "0.00",
+  "tempo_entrega": "",
+  "tempo_retirada": "",
+  "pedido_minimo": "0.00",
+  "aceita_pedidos_online": true
+ },
+ "rbac": {
+  "roles": [
+   {
+    "key": "cliente",
+    "label": "Cliente",
+    "readonly": true
+   },
+   {
+    "key": "atendente",
+    "label": "Atendente",
+    "readonly": false
+   },
+   {
+    "key": "cozinheiro",
+    "label": "Cozinheiro",
+    "readonly": false
+   },
+   {
+    "key": "entregador",
+    "label": "Entregador",
+    "readonly": false
+   },
+   {
+    "key": "administrador",
+    "label": "Administrador",
+    "readonly": false
+   },
+   {
+    "key": "superadmin",
+    "label": "Superadmin (DevMode)",
+    "readonly": false
+   }
+  ],
+  "modulos": [
+   {
+    "modulo": "ADMINISTRACAO",
+    "permissoes": [
+     {
+      "id": 5,
+      "codigo": "GERENCIAR_USUARIOS",
+      "descricao": "Criar, editar ou remover usuários",
+      "roles": [
+       "administrador"
+      ]
+     }
+    ]
+   },
+   {
+    "modulo": "FINANCEIRO",
+    "permissoes": [
+     {
+      "id": 3,
+      "codigo": "FECHAR_CAIXA",
+      "descricao": "Realizar acerto e fechamento de caixa",
+      "roles": [
+       "atendente",
+       "administrador"
+      ]
+     },
+     {
+      "id": 1,
+      "codigo": "VER_METRICAS",
+      "descricao": "Visualizar dashboard de faturamento",
+      "roles": [
+       "administrador"
+      ]
+     }
+    ]
+   },
+   {
+    "modulo": "INVENTARIO",
+    "permissoes": [
+     {
+      "id": 4,
+      "codigo": "EDITAR_ESTOQUE",
+      "descricao": "Editar quantidade de insumos em estoque",
+      "roles": [
+       "administrador",
+       "cozinheiro"
+      ]
+     }
+    ]
+   },
+   {
+    "modulo": "PEDIDOS",
+    "permissoes": [
+     {
+      "id": 2,
+      "codigo": "CANCELAR_PEDIDO",
+      "descricao": "Cancelar pedido já confirmado",
+      "roles": [
+       "atendente",
+       "administrador"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "metricas": {
+  "hoje": {
+   "periodo": "hoje",
+   "inicio": "2026-12-18T00:00:00+00:00",
+   "fim": "2026-12-18T23:59:59.999999+00:00",
+   "total_faturamento": 27.0,
+   "total_pedidos": 1,
+   "ticket_medio": 27.0,
+   "meta_faturamento": 10000.0,
+   "faturamento_mes_atual": 27.0,
+   "progresso_meta_percentual": 0.3,
+   "vendas_por_canal": [
+    {
+     "tipo_atendimento": "balcao",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "vendas_por_pagamento": [
+    {
+     "payment_method": "dinheiro",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "serie_temporal": [
+    {
+     "data": "18/12",
+     "total": 27.0,
+     "pedidos": 1
+    }
+   ]
+  },
+  "7dias": {
+   "periodo": "7dias",
+   "inicio": "2026-12-11T00:00:00+00:00",
+   "fim": "2026-12-18T17:41:34.646261+00:00",
+   "total_faturamento": 27.0,
+   "total_pedidos": 1,
+   "ticket_medio": 27.0,
+   "meta_faturamento": 10000.0,
+   "faturamento_mes_atual": 27.0,
+   "progresso_meta_percentual": 0.3,
+   "vendas_por_canal": [
+    {
+     "tipo_atendimento": "balcao",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "vendas_por_pagamento": [
+    {
+     "payment_method": "dinheiro",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "serie_temporal": [
+    {
+     "data": "11/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "12/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "13/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "14/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "15/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "16/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "17/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "18/12",
+     "total": 27.0,
+     "pedidos": 1
+    }
+   ]
+  },
+  "mes_atual": {
+   "periodo": "mes_atual",
+   "inicio": "2026-12-01T00:00:00+00:00",
+   "fim": "2026-12-18T17:41:34.652304+00:00",
+   "total_faturamento": 27.0,
+   "total_pedidos": 1,
+   "ticket_medio": 27.0,
+   "meta_faturamento": 10000.0,
+   "faturamento_mes_atual": 27.0,
+   "progresso_meta_percentual": 0.3,
+   "vendas_por_canal": [
+    {
+     "tipo_atendimento": "balcao",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "vendas_por_pagamento": [
+    {
+     "payment_method": "dinheiro",
+     "quantidade": 1,
+     "total": 27.0
+    }
+   ],
+   "serie_temporal": [
+    {
+     "data": "01/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "02/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "03/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "04/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "05/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "06/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "07/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "08/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "09/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "10/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "11/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "12/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "13/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "14/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "15/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "16/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "17/12",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "18/12",
+     "total": 27.0,
+     "pedidos": 1
+    }
+   ]
+  },
+  "mes_passado": {
+   "periodo": "mes_passado",
+   "inicio": "2026-11-01T00:00:00+00:00",
+   "fim": "2026-11-30T23:59:59+00:00",
+   "total_faturamento": 0.0,
+   "total_pedidos": 0,
+   "ticket_medio": 0.0,
+   "meta_faturamento": 10000.0,
+   "faturamento_mes_atual": 27.0,
+   "progresso_meta_percentual": 0.3,
+   "vendas_por_canal": [],
+   "vendas_por_pagamento": [],
+   "serie_temporal": [
+    {
+     "data": "01/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "02/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "03/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "04/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "05/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "06/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "07/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "08/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "09/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "10/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "11/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "12/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "13/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "14/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "15/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "16/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "17/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "18/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "19/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "20/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "21/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "22/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "23/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "24/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "25/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "26/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "27/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "28/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "29/11",
+     "total": 0.0,
+     "pedidos": 0
+    },
+    {
+     "data": "30/11",
+     "total": 0.0,
+     "pedidos": 0
+    }
+   ]
+  }
+ },
+ "rpa": {
+  "rpa-01": {
+   "itens_auditados": 2,
+   "alertas": 0,
+   "mensagem": "2 pedidos auditados, 0 corrigidos",
+   "task_id": "rpa-01",
+   "tempo_ms": 16
+  },
+  "rpa-02": {
+   "itens_auditados": 15,
+   "alertas": 1,
+   "insumos_criticos": [
+    "Palmito picado"
+   ],
+   "mensagem": "15 insumos auditados, 1 críticos identificados",
+   "task_id": "rpa-02",
+   "tempo_ms": 0
+  },
+  "rpa-03": {
+   "itens_auditados": 1,
+   "alertas": 1,
+   "receitas": "27.00",
+   "despesas": "0.00",
+   "divergencia_dinheiro": "27.00",
+   "mensagem": "1 lançamentos conciliados, saldo R$ 27.00, divergência em dinheiro R$ 27.00",
+   "task_id": "rpa-03",
+   "tempo_ms": 15
+  }
+ },
+ "turno_template": {
+  "id": 1,
+  "user": 3,
+  "username": "entregador",
+  "user_nome": "Edu Entregador",
+  "user_role": "entregador",
+  "inicio": "2026-12-18T14:41:33.019242-03:00",
+  "fim": null,
+  "saldo_dinheiro": "0.00",
+  "acerto_confirmado": false,
+  "duracao_minutos": 0
+ }
+}
